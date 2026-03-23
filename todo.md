@@ -1,0 +1,62 @@
+# Project TODO
+
+- [x] Configure calming color theme (muted teal palette)
+- [x] Set up tab navigation (Home, Calm, Journal, Tasks)
+- [x] Add icon mappings for all tabs
+- [x] Generate app logo and branding assets
+- [x] Build Home screen with stimulation check-in
+- [x] Build stimulation level meter (1-5 scale)
+- [x] Build mood selector (calm, okay, stressed, overwhelmed, shutdown)
+- [x] Build suggested action cards based on check-in level
+- [x] Build recent journal entries preview on Home
+- [x] Build Calm Down screen with breathing exercise
+- [x] Build animated breathing circle (box breathing 4-4-4-4)
+- [x] Build 5-4-3-2-1 grounding technique walkthrough
+- [x] Build sensory checklist with actionable suggestions
+- [x] Build break timer (5, 10, 15 min options)
+- [x] Build Journal screen with entry list
+- [x] Build new journal entry form with mood and triggers
+- [x] Build journal entry detail view
+- [x] Build Tasks screen with task input
+- [x] Build task list with priority selection
+- [x] Build brain dump mode
+- [x] Build done/completed tasks section
+- [x] Implement AsyncStorage persistence for all data
+- [x] Create data context/store for app state management
+- [x] Add dyslexia-friendly font (OpenDyslexic)
+- [x] Increase letter spacing, line height, and word spacing across all screens
+- [x] Use left-aligned text (no justified or centered body text)
+- [x] Increase minimum font size to 18px for body text
+- [x] Use high-contrast but non-harsh color combinations
+- [x] Add Symptoms Tracker tab with symptom logging
+- [x] Build symptom category selector (sensory, cognitive, emotional, physical)
+- [x] Build symptom severity rating (mild, moderate, severe)
+- [x] Build symptom history list with date grouping
+- [x] Build symptom patterns/summary view
+- [x] Add symptom data to AsyncStorage persistence
+- [x] Update tab navigation to include Symptoms tab
+- [x] Rename app from CalmPath to SensoryReflection
+- [x] Build daily status calendar screen with monthly heatmap view
+- [x] Color-code days by average stimulation/overwhelm level
+- [x] Show day detail with check-ins, journal entries, and symptoms for tapped day
+- [x] Add monthly navigation (previous/next month)
+- [x] Show monthly summary stats (days tracked, average level, most common mood)
+- [x] Add Status tab to navigation
+- [x] Create dynamic mood theme system (colors shift based on mood/stimulation)
+- [x] Home screen background and accent colors change with check-in state
+- [x] Calm screen adapts visuals to current overwhelm level
+- [x] Animated mood indicator on Home screen
+- [x] Build donation page with $1, $2, and custom amount options
+- [x] Add donation link/button accessible from settings or Home screen
+- [x] Update store to accept optional custom timestamp for check-ins and journal entries
+- [x] Add retroactive check-in form when tapping an empty day on the calendar
+- [x] Allow adding a journal note alongside the retroactive check-in
+- [x] Show visual indicator on calendar for retroactively added entries
+- [x] Add custom symptom input so users can log their own symptoms (not just presets)
+- [x] Store custom symptoms and show them in the symptom list
+- [x] Calendar shows full daily overview: status, journal entries, and symptoms for each day
+- [x] Retroactive check-in form when tapping a day on the calendar (for missed days)
+- [x] Retroactive journal note alongside the retroactive check-in
+- [x] Add Privacy Policy screen stating all data is local-only, no cloud, no tracking
+- [x] Add Privacy Policy link accessible from Home or Donate screen
+- [x] Create standalone hosted privacy policy web page with public URL for Google Play
